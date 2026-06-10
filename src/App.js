@@ -1824,34 +1824,6 @@ export default function App() {
     setScreen("draft");
   }
 
-  function triggerManly() {
-    setSpinning(true);
-    setLanded(null);
-    setChoices([]);
-    const target = "MAN";
-    const tile = 92;
-    const total = reelClubs.length;
-    const minIndex = total - CLUB_KEYS.length * 2;
-    let idx = minIndex;
-    for (let i = minIndex; i < total; i++) {
-      if (reelClubs[i] === target) { idx = i; break; }
-    }
-    const containerCenter = 180;
-    const offset = idx * tile + tile / 2 - containerCenter;
-    setReelOffset(0);
-    requestAnimationFrame(() => {
-      setTimeout(() => setReelOffset(offset), 30);
-    });
-    setTimeout(() => {
-      setSpinning(false);
-      setLanded(target);
-      setLastLanded(target);
-      const pool = clubPlayersFor(target, emptySquad(), new Set());
-      setChoices(pool);
-      setLastChoices(pool);
-    }, 2700);
-  }
-
   function doSpin(isReroll = false) {
     if (spinning) return;
     if (isReroll) {
