@@ -1049,7 +1049,6 @@ const PLAYERS = [
   P("Steve Rogers","CRO","1970s","CE",94),
 
   P("Preston Campbell","CRO","2000s","FB",92,["HB"]),
-  P("Mick Cronin","CRO","1980s","CE",92),
   P("Gavin Miller","CRO","1980s","SR",91,["FE"]),
   P("Tommy Bishop","CRO","1970s","HB",90),
   P("Andrew Fifita","CRO","2010s","PR",89),
